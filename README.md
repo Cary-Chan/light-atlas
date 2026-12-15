@@ -6,7 +6,7 @@
 
 ## 发布状态
 
-源码仓库为 [Cary-Chan/light-atlas](https://github.com/Cary-Chan/light-atlas)，GitHub Pages 目标地址为 https://cary-chan.github.io/light-atlas/ 。推送到 `main` 后自动运行发布工作流；实际部署状态见仓库的 Actions 页面。
+网站已于 2026-12-15 部署并核验：[打开见光](https://cary-chan.github.io/light-atlas/)；源码仓库为 [Cary-Chan/light-atlas](https://github.com/Cary-Chan/light-atlas)。推送到 `main` 后自动运行发布工作流；实际部署状态见仓库的 Actions 页面。
 
 GitHub Pages 发布的是可公开访问的网页。仓库是否允许使用 Pages 及能否保持私有，取决于 GitHub 账户套餐与仓库设置；不要把令牌、个人资料或其他私密文件放入本站源码或 `public/`。
 
@@ -39,9 +39,9 @@ npm run preview
 
 ## 每月更新
 
-原有 Codex 任务安排在每月 1 日北京时间 09:00。GitHub 连接和首个部署验证完成后，还需要将任务目的地补充为本仓库：通过 GitHub 插件提交核实后的月份 JSON 到 `main`，由推送触发 Pages 部署。具体步骤见 [MONTHLY-UPDATES.md](MONTHLY-UPDATES.md)。
+现有 Codex 月更任务已于 2026-12-15 接入本仓库，保持每月 1 日北京时间 09:00。任务核实官方展讯后提交月份 JSON 到 `main`，触发 Pages 部署并核对公开数据，同时继续同步原 Sites 私有站。下一次计划运行于 2027-01-01 09:00；定时任务首次向 GitHub 更新将在该次运行发生，不能将配置完成称作已执行未来更新。具体步骤见 [MONTHLY-UPDATES.md](MONTHLY-UPDATES.md)。
 
-迁移目录本身不会创建新的定时任务，也不代表原任务已经改为更新 GitHub。不能只定时重新构建而声称已经核实新的展讯。
+首批 2026 年 11 月与 12 月月刊已随迁移发布；已核验的 12 月月刊含 9 场展览。不能只定时重新构建而声称已经核实新的展讯。
 
 ## 图片与内容署名
 
