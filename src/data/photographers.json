@@ -1,0 +1,364 @@
+[
+  {
+    "id": "fan-ho",
+    "name": "何藩",
+    "englishName": "Fan Ho",
+    "region": "国内",
+    "country": "中国香港",
+    "tags": [
+      "街头",
+      "黑白",
+      "光影"
+    ],
+    "description": "用光、影和几何线条，记录旧香港街巷里普通人的生活。",
+    "url": "https://fanho-forgetmenot.com/images",
+    "image": "https://images.squarespace-cdn.com/content/v1/57c921f6893fc02a0ad26bfc/1474827899147-MG5W9MV376YG7GQRJM2S/Young%2BFan%2BHo",
+    "imageLabel": "青年何藩 · 官网肖像",
+    "credit": "Fan Ho Trust and Estate",
+    "imageType": "portrait",
+    "imageRights": "all-rights-reserved",
+    "imageSource": "https://fanho-forgetmenot.com/about",
+    "sources": [
+      "https://fanho-forgetmenot.com/about",
+      "https://fanho-forgetmenot.com/images"
+    ],
+    "linkLabel": "查看官方作品集",
+    "linkType": "遗产管理方官网",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 326168
+  },
+  {
+    "id": "steve-mccurry",
+    "name": "史蒂夫·麦柯里",
+    "englishName": "Steve McCurry",
+    "region": "国际",
+    "country": "美国",
+    "tags": [
+      "人像",
+      "纪实",
+      "色彩"
+    ],
+    "description": "以浓郁色彩和人物眼神，让远方的生活变得可感可亲。",
+    "url": "https://www.stevemccurry.com/portraits",
+    "image": "/images/steve-mccurry.jpg",
+    "imageLabel": "史蒂夫·麦柯里肖像，2011",
+    "credit": "John Ramspott / Wikimedia Commons / CC BY 2.0",
+    "imageType": "portrait",
+    "imageRights": "CC BY 2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Steve_McCurry_(5824371040).jpg",
+    "sources": [
+      "https://www.stevemccurry.com/about",
+      "https://www.stevemccurry.com/portraits",
+      "https://commons.wikimedia.org/wiki/File:Steve_McCurry_(5824371040).jpg"
+    ],
+    "linkLabel": "查看官方人像作品",
+    "linkType": "个人官网",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 587433,
+    "remoteImage": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Steve_McCurry_%285824371040%29.jpg"
+  },
+  {
+    "id": "yan-ming",
+    "name": "严明",
+    "englishName": "Yan Ming",
+    "region": "国内",
+    "country": "中国",
+    "tags": [
+      "纪实",
+      "黑白",
+      "日常"
+    ],
+    "description": "从看似平常的生活场景里，发现带着诗意与幽默的瞬间。",
+    "url": "https://yanming.im/country-of-ambition/",
+    "image": "https://yanming.im/files/gimgs/3_q20.jpg",
+    "imageLabel": "《大国志》系列 · 官网作品预览",
+    "credit": "摄影：严明",
+    "imageType": "work-preview",
+    "imageRights": "all-rights-reserved",
+    "imageSource": "https://yanming.im/country-of-ambition/",
+    "sources": [
+      "https://www.yanming.im/about/",
+      "https://yanming.im/country-of-ambition/"
+    ],
+    "linkLabel": "查看个人作品集",
+    "linkType": "个人官网",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 288046
+  },
+  {
+    "id": "rinko-kawauchi",
+    "name": "川内伦子",
+    "englishName": "Rinko Kawauchi",
+    "region": "国际",
+    "country": "日本",
+    "tags": [
+      "日常",
+      "自然",
+      "光影"
+    ],
+    "description": "从微光、花草与生活细节中，找到容易被忽略的温柔。",
+    "url": "https://rinkokawauchi.com/en/works/",
+    "image": "https://rinkokawauchi.com/en/wp-content/uploads/sites/2/2017/12/Illuminance_01_L-600x600.jpg",
+    "imageLabel": "《Illuminance》，2011 · 官网作品预览",
+    "credit": "© Rinko Kawauchi",
+    "imageType": "work-preview",
+    "imageRights": "all-rights-reserved",
+    "imageSource": "https://rinkokawauchi.com/en/works/194/",
+    "sources": [
+      "https://rinkokawauchi.com/en/works/",
+      "https://rinkokawauchi.com/en/works/194/",
+      "https://rinkokawauchi.com/en/biography/"
+    ],
+    "linkLabel": "查看个人作品集",
+    "linkType": "个人官网",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 74544
+  },
+  {
+    "id": "zhang-kechun",
+    "name": "张克纯",
+    "englishName": "Zhang Kechun",
+    "region": "国内",
+    "country": "中国",
+    "tags": [
+      "风光",
+      "当代",
+      "人与自然"
+    ],
+    "description": "以安静、淡雅的风景，观察人们怎样生活在山水之间。",
+    "url": "https://www.lagalerie.hk/zhang-kechun",
+    "image": "https://static.wixstatic.com/media/6d1877_ffe35674a3dc4248a571241595a38d45~mv2.jpg/v1/fill/w_850%2Ch_351%2Cal_c%2Cq_80%2Cusm_0.66_1.00_0.01%2Cenc_avif%2Cquality_auto/8%20%E4%B8%89%E5%B3%BD%E8%A3%A1%E7%9A%84%E5%B0%8F%E9%BE%8D%E8%88%9F.jpg",
+    "imageLabel": "《三峡里的小龙舟》，2015 · 画廊预览",
+    "credit": "摄影：张克纯 / La Galerie",
+    "imageType": "work-preview",
+    "imageRights": "all-rights-reserved",
+    "imageSource": "https://www.lagalerie.hk/zhang-kechun",
+    "sources": [
+      "https://www.lagalerie.hk/zhang-kechun",
+      "https://www.doors-agency.com/zh/2022/01/29/zhang-kechun-interview-cn/"
+    ],
+    "linkLabel": "查看画廊作品集",
+    "linkType": "画廊艺术家作品页",
+    "verificationNote": "作品标题与画廊图片对应。2026-11-18 经 HTTP GET 验证返回 200 image/jpeg，并核对为《三峡里的小龙舟》双联作品。历史个人域名内容已变更，继续使用画廊作品入口。",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 13769
+  },
+  {
+    "id": "feng-li",
+    "name": "冯立",
+    "englishName": "Feng Li",
+    "region": "国内",
+    "country": "中国",
+    "tags": [
+      "街头",
+      "闪光灯",
+      "时尚"
+    ],
+    "description": "用直接的闪光灯，把日常生活中奇妙、意外的一面照亮。",
+    "url": "https://theagents.club/feng-li/profile",
+    "image": "https://i.mdel.net/i/db/2018/9/980160/980160-500w.jpg",
+    "imageLabel": "冯立 · Models.com 资料页预览",
+    "credit": "来源：Models.com / Feng Li 资料页",
+    "imageType": "profile-preview",
+    "imageRights": "all-rights-reserved",
+    "imageSource": "https://models.com/people/feng-li",
+    "sources": [
+      "https://theagents.club/feng-li/profile",
+      "https://models.com/people/feng-li"
+    ],
+    "linkLabel": "查看作品档案",
+    "linkType": "摄影行业作品档案",
+    "verificationNote": "资料页头像链接，并未提供该肖像摄影者署名；不要自行编造作者。",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 31982
+  },
+  {
+    "id": "chen-man",
+    "name": "陈漫",
+    "englishName": "Chen Man",
+    "region": "国内",
+    "country": "中国",
+    "tags": [
+      "人像",
+      "时尚",
+      "视觉艺术"
+    ],
+    "description": "将鲜明色彩与中国视觉元素，带进当代时尚人像。",
+    "url": "https://models.com/people/chen-man",
+    "image": "https://i.mdel.net/i/db/2026/5/2806845/2806845-250tn.jpg",
+    "imageLabel": "Harper’s Bazaar China 2026 年 6 月封面 · 作品预览",
+    "credit": "摄影：陈漫 / Harper’s Bazaar China；预览来源：Models.com",
+    "imageType": "work-preview",
+    "imageRights": "all-rights-reserved",
+    "imageSource": "https://models.com/people/chen-man",
+    "sources": [
+      "https://models.com/people/chen-man",
+      "https://www.cpanet.org.cn/detail_news_126923.html"
+    ],
+    "linkLabel": "查看摄影作品档案",
+    "linkType": "摄影行业作品档案",
+    "verificationNote": "Models.com 的资料头像实际为无照片占位图，因此改用页面列出的真实封面作品。封面人物并非陈漫本人。",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 25429
+  },
+  {
+    "id": "lu-nan",
+    "name": "吕楠",
+    "englishName": "Lu Nan",
+    "region": "国内",
+    "country": "中国",
+    "tags": [
+      "纪实",
+      "黑白",
+      "人文"
+    ],
+    "description": "用长期、耐心的黑白拍摄，关注普通人的处境与尊严。",
+    "url": "https://photographyofchina.com/author/lu-nan",
+    "image": "https://store.magnumphotos.com/cdn/shop/collections/PAR283063.jpg?v=1711679378&width=1110",
+    "imageLabel": "吕楠作品 · 马格南档案页面预览",
+    "credit": "吕楠 / Magnum Photos",
+    "imageType": "work-preview",
+    "imageRights": "all-rights-reserved",
+    "imageSource": "https://store.magnumphotos.com/collections/lu-nan",
+    "sources": [
+      "https://photographyofchina.com/author/lu-nan",
+      "https://www.nothingart.net/zh/artist/lv-nan/",
+      "https://store.magnumphotos.com/collections/lu-nan"
+    ],
+    "linkLabel": "查看影像专题",
+    "linkType": "摄影专题平台艺术家页",
+    "verificationNote": "马格南合集页当前无在售作品，故主入口选专题平台。页面预览未给具体照片标题，不得编造作品名或称其为本人肖像。避免宣称其当前仍为马格南成员。",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 149169
+  },
+  {
+    "id": "ansel-adams",
+    "name": "安塞尔·亚当斯",
+    "englishName": "Ansel Adams",
+    "region": "国际",
+    "country": "美国",
+    "tags": [
+      "风光",
+      "黑白",
+      "自然"
+    ],
+    "description": "用丰富的黑白层次，表现山川、森林和美国西部的壮阔。",
+    "url": "https://www.anseladams.com/pages/explore-photographs",
+    "image": "/images/ansel-adams.jpg",
+    "imageLabel": "安塞尔·亚当斯与相机，约 1950 年",
+    "credit": "J. Malcolm Greany / Wikimedia Commons / Public Domain",
+    "imageType": "portrait",
+    "imageRights": "Public Domain（来源页说明为美国联邦政府雇员职务作品）",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Ansel_Adams_and_camera.jpg",
+    "sources": [
+      "https://www.anseladams.com/pages/explore-photographs",
+      "https://commons.wikimedia.org/wiki/File:Ansel_Adams_and_camera.jpg"
+    ],
+    "linkLabel": "探索经典摄影作品",
+    "linkType": "官方画廊",
+    "imageLicenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 2929225,
+    "remoteImage": "https://upload.wikimedia.org/wikipedia/commons/0/05/Ansel_Adams_and_camera.jpg"
+  },
+  {
+    "id": "vivian-maier",
+    "name": "薇薇安·迈尔",
+    "englishName": "Vivian Maier",
+    "region": "国际",
+    "country": "美国",
+    "tags": [
+      "街头",
+      "黑白",
+      "自拍"
+    ],
+    "description": "从城市街头到镜中的自己，以敏锐眼光记录普通人的日常。",
+    "url": "https://www.vivianmaier.com/",
+    "image": "https://www.vivianmaier.com/wp-content/uploads/2013/10/VM1954W02936-11-MC.jpg",
+    "imageLabel": "《Self-Portrait》，1954",
+    "credit": "© Estate of Vivian Maier / Maloof Collection",
+    "imageType": "self-portrait",
+    "imageRights": "all-rights-reserved",
+    "imageSource": "https://www.vivianmaier.com/gallery/self-portraits/",
+    "sources": [
+      "https://www.vivianmaier.com/",
+      "https://www.vivianmaier.com/gallery/self-portraits/",
+      "https://www.vivianmaier.com/frequently-asked-questions/"
+    ],
+    "linkLabel": "查看档案作品集",
+    "linkType": "Maloof Collection 档案网站",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 186438
+  },
+  {
+    "id": "henri-cartier-bresson",
+    "name": "亨利·卡蒂埃-布列松",
+    "englishName": "Henri Cartier-Bresson",
+    "region": "国际",
+    "country": "法国",
+    "tags": [
+      "街头",
+      "纪实",
+      "决定性瞬间"
+    ],
+    "description": "在人物、动作与画面结构恰好相遇时，按下快门。",
+    "url": "https://www.henricartierbresson.org/en/expositions/henri-cartier-bresson/",
+    "image": "https://www.henricartierbresson.org/wp-content/uploads/2025/12/08_Henri-Cartier-Bresson-Les-Halles-Paris-France-1952-728x1109.png",
+    "imageLabel": "《Les Halles, Paris, France》，1952",
+    "credit": "© Fondation Henri Cartier-Bresson / Magnum Photos",
+    "imageType": "work-preview",
+    "imageRights": "all-rights-reserved",
+    "imageSource": "https://www.henricartierbresson.org/en/expositions/henri-cartier-bresson/",
+    "sources": [
+      "https://www.henricartierbresson.org/en/expositions/henri-cartier-bresson/",
+      "https://www.henricartierbresson.org/en/hcb/collections/"
+    ],
+    "linkLabel": "查看基金会作品专题",
+    "linkType": "艺术家基金会",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 558730
+  },
+  {
+    "id": "alex-webb",
+    "name": "亚历克斯·韦伯",
+    "englishName": "Alex Webb",
+    "region": "国际",
+    "country": "美国",
+    "tags": [
+      "街头",
+      "色彩",
+      "复杂构图"
+    ],
+    "description": "把强烈光影、丰富色彩和街头人物，组织进充满层次的画面。",
+    "url": "https://store.magnumphotos.com/collections/alex-webb",
+    "image": "/images/alex-webb.jpg",
+    "imageLabel": "亚历克斯·韦伯肖像，2011",
+    "credit": "John Ramspott / Wikimedia Commons / CC BY 2.0",
+    "imageType": "portrait",
+    "imageRights": "CC BY 2.0",
+    "imageSource": "https://commons.wikimedia.org/wiki/File:Alex_Webb.jpg",
+    "sources": [
+      "https://store.magnumphotos.com/collections/alex-webb",
+      "https://commons.wikimedia.org/wiki/File:Alex_Webb.jpg"
+    ],
+    "linkLabel": "查看马格南作品集",
+    "linkType": "Magnum Photos 官方作品页",
+    "imageLicenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+    "imageVerifiedAt": "2026-11-18",
+    "imageHttpStatus": 200,
+    "imageBytes": 709389,
+    "remoteImage": "https://upload.wikimedia.org/wikipedia/commons/3/32/Alex_Webb.jpg"
+  }
+]

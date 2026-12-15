@@ -1,0 +1,109 @@
+{
+  "month": "2026-12",
+  "updatedAt": "2026-12-01T09:05:59+08:00",
+  "checkedAt": "2026-12-01",
+  "exhibitions": [
+    {
+      "id": "travel-photo-awards-2026-shanghai",
+      "title": "跟着“海考”去旅行——2026年第四届上海旅行摄影大展优秀作品展",
+      "artist": "李国华、黄辛、黄敏等100幅入选作品创作者",
+      "venue": "上海春秋艺术空间、春秋国际大厦",
+      "address": "上海市长宁区定西路1558号三楼；上海市长宁区昭化路699号一楼",
+      "startDate": "2026-11-20",
+      "endDate": "2026-12-01",
+      "description": "从16347幅投稿中遴选100幅作品，以城市建筑、街巷生活、节庆与自然生态等主题呈现上海的多元面貌；线下双展与线上云展同步。",
+      "url": "https://www.shcn.gov.cn/col6991/20261124/1320950.html",
+      "price": "免费"
+    },
+    {
+      "id": "fotografiska-huang-jingyao-la-denivelee",
+      "title": "黄静瑶：落差",
+      "artist": "黄静瑶",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-09-18",
+      "endDate": "2026-12-06",
+      "description": "以摄影为核心并延伸至拼贴、雕塑和装置，通过数字图像的失真、拆解与重构，探讨记忆、城市与观看方式。",
+      "url": "https://shanghai.fotografiska.com/en/exhibitions/huang-jingyao"
+    },
+    {
+      "id": "fotografiska-liu-shuwei-spiral-echoes",
+      "title": "刘树伟：螺旋的回响",
+      "artist": "刘树伟",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-11-10",
+      "endDate": "2026-12-06",
+      "description": "以艺术家为路易威登《时尚之眼》上海特辑创作的摄影为起点，结合光、动力装置与材料实验，探索观看方式和图像边界。",
+      "url": "https://shanghai.fotografiska.com/zh/exhibitions/liu-shuwei"
+    },
+    {
+      "id": "fotografiska-tan-yingjie-nocturnal-reflections",
+      "title": "谭英杰：夜间思绪",
+      "artist": "谭英杰",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-09-18",
+      "endDate": "2027-01-10",
+      "description": "汇集图像雕塑、空间装置与动态影像，关注图像如何被形成、切分、移动并重新赋予意义。",
+      "url": "https://shanghai.fotografiska.com/en/exhibitions/tan-yingjie"
+    },
+    {
+      "id": "fotografiska-candida-hoefer-rehearsing-assembly",
+      "title": "康迪达·赫弗：集会排演",
+      "artist": "康迪达·赫弗（Candida Höfer）",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-10-30",
+      "endDate": "2027-02-21",
+      "description": "精选28件跨越20世纪90年代至今的彩色摄影作品，以剧院、图书馆、博物馆和档案馆等公共建筑空间为对象，观察集体生活的空间秩序。",
+      "url": "https://shanghai.fotografiska.com/en/exhibitions/candida-hoefer"
+    },
+    {
+      "id": "fotografiska-hong-kong-reframed-2026",
+      "title": "再构香港：何藩与沙龙一代——现代性转折时刻的摄影",
+      "artist": "何藩、陈复礼、常惠珍等15位摄影家",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-10-30",
+      "endDate": "2027-02-21",
+      "description": "通过72件摄影原作、26件重印及47件历史出版物，回望20世纪50至60年代香港沙龙摄影的形成、传播与城市视觉文化。",
+      "url": "https://shanghai.fotografiska.com/en/exhibitions/group-exhibition-hk"
+    },
+    {
+      "id": "shanghai-art-museum-chen-haiwen-56-ethnic-groups",
+      "title": "共此山河·中华五十六民族——陈海汶摄影作品展",
+      "artist": "陈海汶",
+      "venue": "上海美术馆（中华艺术宫）",
+      "address": "上海市浦东新区上南路153号",
+      "startDate": "2026-11-06",
+      "endDate": "2027-02-21",
+      "description": "展出摄影家历时近20年创作的200余件民族纪实摄影作品及相关影像，以肖像、群像、全家福、生活劳作和节庆风俗呈现中华五十六民族的生活图景。",
+      "url": "https://www.artmuseumonline.org/art/art/visitGuide/xwgg/2026/11/02/2c906d9b9e0127fe01a19f50347f427b.html",
+      "price": "免费"
+    },
+    {
+      "id": "fotografiska-prix-pictet-storm",
+      "title": "Storm｜Prix Pictet 第十一届入围作品展",
+      "artist": "Prix Pictet 第十一届12位入围摄影师（群展）",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-12-11",
+      "endDate": "2027-02-07",
+      "description": "Prix Pictet 第十一届以“Storm”为主题，十二位入围摄影师从自然灾害、流离失所、社会动荡与更新希望等角度回应当代世界的剧烈变化。",
+      "url": "https://prix.pictet.com/exhibitions-and-events/storm-fotografiska-shanghai"
+    },
+    {
+      "id": "shanghai-citizen-art-exhibition-11-photography",
+      "title": "“风华视界”第十一届上海市民艺术（美术、书法、摄影）大展",
+      "artist": "上海市民摄影创作者（群星作品及入选作品）",
+      "venue": "上海市普陀区文化馆展厅、上海环球港环球展厅",
+      "address": "上海市普陀区兰溪路138号；上海市普陀区中山北路3300号",
+      "startDate": "2026-12-18",
+      "endDate": "2027-01-03",
+      "description": "面向上海市民创作者的综合艺术大展，其中摄影门类计划展出180幅群星作品及入选作品，呈现城市发展与市民生活。",
+      "url": "https://www.shanghai.gov.cn/nw17239/20260716/a996f5e550db48b9b24a220e7660d2fe.html"
+    }
+  ],
+  "note": "2026-12-01核实：Fotografiska上海当前及官方预告、上海美术馆、上海市文化和旅游局及市区政府官方展讯。未确认票价的项目未填写票价；未纳入已于11月结束的第18届上海国际摄影艺术展览。"
+}

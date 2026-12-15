@@ -1,0 +1,90 @@
+{
+  "month": "2026-11",
+  "updatedAt": "2026-11-18T00:00:00+08:00",
+  "checkedAt": "2026-11-18",
+  "note": "每月整理一次上海摄影与影像展览，区分本月新开与跨月在展。展期、开放时间及票务以官方最新公告为准；页面信息卡为本站整理，并非官方海报。",
+  "exhibitions": [
+    {
+      "id": "liu-shuwei-202611",
+      "title": "螺旋的回响",
+      "artist": "刘树伟",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-11-10",
+      "endDate": "2026-12-06",
+      "description": "从艺术家拍摄的上海影像出发，在摄影、光、动力装置与材料实验中探索城市、身体与记忆。",
+      "url": "https://shanghai.fotografiska.com/zh/exhibitions/liu-shuwei",
+      "price": "场馆成人票：工作日80元；周末及法定节假日100元，以官方票务规则为准。"
+    },
+    {
+      "id": "chen-haiwen-202611",
+      "title": "共此山河·中华五十六民族",
+      "artist": "陈海汶",
+      "venue": "上海美术馆（中华艺术宫）15号展厅",
+      "address": "上海市浦东新区上南路153号（西门参观入口）",
+      "startDate": "2026-11-06",
+      "endDate": "2027-02-21",
+      "description": "二百余件民族纪实摄影作品及相关影像，记录五十六个民族的生活、劳作与文化传承。",
+      "url": "https://new.artmuseumonline.org/art/art/visitGuide/xwgg/2026/11/02/2c906d9b9e0127fe01a19f562ed2430a.html"
+    },
+    {
+      "id": "zhumeng-dongfang-202611",
+      "title": "逐梦东方——红色文化摄影展",
+      "artist": "群展",
+      "venue": "长寿社区文化活动中心苏州河步道展示廊",
+      "address": "上海市普陀区苏州河步道景源段（叶家宅路至胶州路段）",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-30",
+      "description": "普陀区11月官方观展指南公布的红色文化主题摄影展。",
+      "url": "https://www.shanghai.gov.cn/nw17239/20261030/41f1696168cf4e54b4b04b9dcdbed40f.html"
+    },
+    {
+      "id": "candida-hoefer-202610",
+      "title": "集会排演",
+      "artist": "康迪达·赫弗",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-10-30",
+      "endDate": "2027-02-21",
+      "description": "以28件彩色摄影作品观察图书馆、剧院等公共空间的结构、秩序与生活痕迹。",
+      "url": "https://shanghai.fotografiska.com/zh/exhibitions/candida-hoefer",
+      "price": "场馆成人票：工作日80元；周末及法定节假日100元，以官方票务规则为准。"
+    },
+    {
+      "id": "hong-kong-reframed-202610",
+      "title": "再构香港：何藩与沙龙一代",
+      "artist": "何藩、陈复礼、常惠珍等",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-10-30",
+      "endDate": "2027-02-21",
+      "description": "汇聚何藩、陈复礼、常惠珍等15位摄影家的作品，回望20世纪五六十年代的香港沙龙摄影。",
+      "url": "https://shanghai.fotografiska.com/zh/exhibitions/group-exhibition-hk",
+      "price": "场馆成人票：工作日80元；周末及法定节假日100元，以官方票务规则为准。"
+    },
+    {
+      "id": "huang-jingyao-202609",
+      "title": "落差",
+      "artist": "黄静瑶",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-09-18",
+      "endDate": "2026-12-06",
+      "description": "将摄影与拼贴、雕塑及装置结合，探索城市记忆、图像失真与材料之间的关系。",
+      "url": "https://shanghai.fotografiska.com/zh/exhibitions/huang-jingyao",
+      "price": "场馆成人票：工作日80元；周末及法定节假日100元，以官方票务规则为准。"
+    },
+    {
+      "id": "tan-yingjie-202609",
+      "title": "夜间思绪",
+      "artist": "谭英杰",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-09-18",
+      "endDate": "2027-01-10",
+      "description": "通过图像雕塑、空间装置与影像，将平面图像切割、翻转并在空间中重组。",
+      "url": "https://shanghai.fotografiska.com/zh/exhibitions/tan-yingjie",
+      "price": "场馆成人票：工作日80元；周末及法定节假日100元，以官方票务规则为准。"
+    }
+  ]
+}
