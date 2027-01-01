@@ -1,0 +1,107 @@
+{
+  "month": "2027-01",
+  "updatedAt": "2027-01-01T09:05:06+08:00",
+  "checkedAt": "2027-01-01",
+  "exhibitions": [
+    {
+      "id": "fotografiska-huang-jingyao-la-denivelee",
+      "title": "黄静瑶：落差",
+      "artist": "黄静瑶",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-09-18",
+      "endDate": "2027-01-10",
+      "description": "以摄影为核心并延伸至拼贴、雕塑和装置，通过数字图像的失真、拆解与重构，探讨记忆、城市与观看方式。",
+      "url": "https://shanghai.fotografiska.com/en/exhibitions/huang-jingyao"
+    },
+    {
+      "id": "fotografiska-tan-yingjie-nocturnal-reflections",
+      "title": "谭英杰：夜间思绪",
+      "artist": "谭英杰",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-09-18",
+      "endDate": "2027-01-10",
+      "description": "汇集图像雕塑、空间装置与动态影像，关注图像如何被形成、切分、移动并重新赋予意义。",
+      "url": "https://shanghai.fotografiska.com/en/exhibitions/tan-yingjie"
+    },
+    {
+      "id": "fotografiska-candida-hoefer-rehearsing-assembly",
+      "title": "康迪达·赫弗：集会排演",
+      "artist": "康迪达·赫弗（Candida Höfer）",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-10-30",
+      "endDate": "2027-02-21",
+      "description": "精选28件跨越20世纪90年代至今的彩色摄影作品，以剧院、图书馆、博物馆和档案馆等公共建筑空间为对象，观察集体生活的空间秩序。",
+      "url": "https://shanghai.fotografiska.com/en/exhibitions/candida-hoefer"
+    },
+    {
+      "id": "fotografiska-hong-kong-reframed-2026",
+      "title": "再构香港：何藩与沙龙一代——现代性转折时刻的摄影",
+      "artist": "何藩、陈复礼、常惠珍等15位摄影家",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-10-30",
+      "endDate": "2027-02-21",
+      "description": "通过72件摄影原作、26件重印及47件历史出版物，回望20世纪50至60年代香港沙龙摄影的形成、传播与城市视觉文化。",
+      "url": "https://shanghai.fotografiska.com/en/exhibitions/group-exhibition-hk"
+    },
+    {
+      "id": "fotografiska-shanghai-prix-pictet-storm",
+      "title": "百达摄影奖：“风暴”（Storm）主题展",
+      "artist": "Prix Pictet 第十一届12位入围摄影师（群展）",
+      "venue": "Fotografiska 影像艺术中心",
+      "address": "上海市静安区光复路127号",
+      "startDate": "2026-12-11",
+      "endDate": "2027-02-21",
+      "description": "十二位入围艺术家以摄影回应环境与社会危机中的破坏、流离、动荡与重生，呈现摄影与可持续发展议题的全球对话。",
+      "url": "https://shanghai.fotografiska.com/zh/exhibitions/prixpictet"
+    },
+    {
+      "id": "shanghai-art-museum-chen-haiwen-56-ethnic-groups",
+      "title": "共此山河·中华五十六民族——陈海汶摄影作品展",
+      "artist": "陈海汶",
+      "venue": "上海美术馆（中华艺术宫）",
+      "address": "上海市浦东新区上南路153号",
+      "startDate": "2026-11-06",
+      "endDate": "2027-02-21",
+      "description": "展出摄影家历时近20年创作的200余件民族纪实摄影作品及相关影像，以肖像、群像、全家福、生活劳作和节庆风俗呈现中华五十六民族的生活图景。",
+      "url": "https://www.artmuseumonline.org/art/art/zlgz/zl/dqzl/index.html"
+    },
+    {
+      "id": "shanghai-citizen-art-exhibition-11-photography",
+      "title": "“风华视界”第十一届上海市民艺术（美术、书法、摄影）大展",
+      "artist": "上海市民摄影创作者（群星作品及入选作品）",
+      "venue": "上海环球港、普陀区文化馆、刘海粟美术馆（分馆）",
+      "address": "上海市普陀区中山北路3300号；上海市普陀区兰溪路138号；上海市普陀区铜川路1869号",
+      "startDate": "2026-12-18",
+      "endDate": "2027-01-03",
+      "description": "由上海市文化和旅游局等主办的综合艺术大展，660件入展作品在三处展厅同步呈现，其中包含摄影作品，记录城市新貌、日常生活与市民风采。",
+      "url": "https://www.shanghai.gov.cn/nw17239/20261202/a69fe2b8bc8f4f4bbb37861a96cc8e69.html"
+    },
+    {
+      "id": "jingan-static-space-photography-2027",
+      "title": "帧藏静安·探索视界——“静·Space”艺术摄影展",
+      "artist": "静安区摄影创作者（80件入选作品）",
+      "venue": "上海市静安区文化馆尚·空间",
+      "address": "上海市静安区乌鲁木齐北路459号一号楼3楼",
+      "startDate": "2026-12-30",
+      "endDate": "2027-02-21",
+      "description": "从3692幅投稿中遴选80件作品，分“静安·帧藏”和“视界·探索”板块，记录静安城市风貌、人文景观与实验性影像创作。",
+      "url": "https://www.jingan.gov.cn/rmtzx/003001/20261230/98ba380c-a393-43b9-b494-ca721a1bfcf3.html"
+    },
+    {
+      "id": "jingan-jisp-public-creation-2027",
+      "title": "2026 JISP公众创作成果展",
+      "artist": "市民摄影征集与青少年创意征集入选创作者",
+      "venue": "静安雕塑公园艺术中心",
+      "address": "上海市静安区石门二路128号",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-31",
+      "description": "第九届中国·上海静安国际雕塑展的第三期室内专题展，集中展示市民摄影征集与青少年创意征集的优秀作品。",
+      "url": "https://www.shanghai.gov.cn/nw15343/20260915/5755fec64b2d40f3a9dfc5fe747758c1.html"
+    }
+  ],
+  "note": "2027-01-01核实：Fotografiska上海、上海美术馆、上海市文化和旅游局及静安、普陀等区政府官方展讯。仅收录与2027年1月相交的摄影或影像项目；未确认票价均省略。"
+}
